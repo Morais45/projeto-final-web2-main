@@ -1,0 +1,8 @@
+CREATE TABLE completed_events (
+  id SERIAL PRIMARY KEY,
+  event_id INTEGER NOT NULL,
+  title VARCHAR(255) NOT NULL,
+  date DATE NOT NULL,
+  time VARCHAR(5),
+  completed_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
